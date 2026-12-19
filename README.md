@@ -97,7 +97,7 @@ I'm eager to learn, adapt to new technologies, and take ownership of challenging
 
 I'm always open to connecting with professionals, recruiters, and people working in Data Analytics, Business Intelligence, and Data Engineering.
 
-- **LinkedIn:** LINK (https://www.linkedin.com/in/rishabh-kumar-sharma097/)
+- **LinkedIn:** [LINK](https://www.linkedin.com/in/rishabh-kumar-sharma097/)
 - **GitHub:** [Explore my repositories](https://github.com/Rishabh0097)
 
 ---
